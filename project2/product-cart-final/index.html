@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Frontend Mentor | Product list with cart</title>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <main>
+      <h1>Desserts</h1>
+      <ul class="products" id="products"></ul>
+    </main>
+
+    <aside class="cart" aria-labelledby="cart-title">
+      <h2 class="cart__title" id="cart-title" tabindex="-1">Your Cart (<span id="cart-count">0</span>)</h2>
+
+      <div class="cart__empty" id="cart-empty">
+        <img src="./assets/images/illustration-empty-cart.svg" alt="" width="128" height="128">
+        <p>Your added items will appear here</p>
+      </div>
+
+      <div id="cart-full" hidden>
+        <ul id="cart-items"></ul>
+        <p class="total">Order Total <strong id="cart-total"></strong></p>
+        <p class="carbon">
+          <img src="./assets/images/icon-carbon-neutral.svg" alt="" width="21" height="20">
+          <span>This is a <b>carbon-neutral</b> delivery</span>
+        </p>
+        <button class="primary" id="confirm" type="button">Confirm Order</button>
+      </div>
+    </aside>
+  </div>
+
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <img src="./assets/images/icon-order-confirmed.svg" alt="" width="48" height="48">
+    <h2 id="modal-title">Order Confirmed</h2>
+    <p class="modal__subtitle">We hope you enjoy your food!</p>
+    <div class="summary">
+      <ul id="summary-items"></ul>
+      <p class="total">Order Total <strong id="summary-total"></strong></p>
+    </div>
+    <button class="primary" id="new-order" type="button">Start New Order</button>
+  </dialog>
+
+  <p class="visually-hidden" id="status" role="status"></p>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Maamoon Suliman</a>.
+  </footer>
+</body>
+</html>
